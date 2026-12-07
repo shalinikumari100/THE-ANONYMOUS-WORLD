@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Anonymous World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WELCOME PAGE -->
+
+    <section id="welcomePage" class="welcome-page">
+
+        <div class="stars"></div>
+
+        <div class="welcome-content">
+
+            <div class="welcome-icon">✉</div>
+
+            <p class="small-heading">A LITTLE WORLD OF WORDS</p>
+
+            <h1>Welcome, Stranger.</h1>
+
+            <p class="welcome-description">
+                Somewhere in this world, someone has a letter for you.
+                <br>
+                Leave your identity behind. Bring your heart.
+            </p>
+
+            <form id="welcomeForm">
+
+                <input
+                    type="text"
+                    id="visitorName"
+                    placeholder="What should we call you?"
+                    maxlength="25"
+                    required
+                >
+
+                <div class="captcha-box">
+
+                    <label id="captchaQuestion">
+                        What is 2 + 2?
+                    </label>
+
+                    <input
+                        type="number"
+                        id="captchaAnswer"
+                        placeholder="Your answer"
+                        required
+                    >
+
+                </div>
+
+                <p id="welcomeError" class="error-message"></p>
+
+                <button type="submit" class="enter-button">
+                    ENTER THE WORLD <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="footer-note">
+                You are anonymous here. ♡
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WORLD -->
+
+    <section id="worldPage" class="world-page hidden">
+
+        <div class="world-stars"></div>
+
+        <header class="world-header">
+
+            <p class="world-label">THE ANONYMOUS WORLD</p>
+
+            <p id="visitorGreeting">
+                Welcome, stranger.
+            </p>
+
+        </header>
+
+
+        <main class="world-content">
+
+            <h2>Letters from strangers.</h2>
+
+            <p class="world-description">
+                Every envelope holds a little piece of someone.
+                <br>
+                Choose one. You never know what you'll find.
+            </p>
+
+            <div id="letterSpace" class="letter-space">
+
+                <!-- JavaScript creates floating envelopes here -->
+
+            </div>
+
+        </main>
+
+
+        <div class="world-bottom">
+
+            <p>Have something on your mind?</p>
+
+            <button id="writeButton" class="write-button">
+                ✉ Leave a message
+            </button>
+
+            <p class="bottom-note">
+                Your words might find someone who needs them.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- READ LETTER MODAL -->
+
+    <div id="readModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <button class="close-button" id="closeRead">
+                ×
+            </button>
+
+            <p class="paper-label">A LETTER FOR YOU</p>
+
+            <h2>Dear Stranger,</h2>
+
+            <div id="letterText" class="letter-text"></div>
+
+            <p id="letterSender" class="letter-sender"></p>
+
+            <p class="letter-ending">With love, from somewhere. ♡</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- WRITE LETTER MODAL -->
+
+    <div id="writeModal" class="modal hidden">
+
+        <div class="write-modal-content">
+
+            <button class="close-button" id="closeWrite">
+                ×
+            </button>
+
+            <p class="paper-label">A MESSAGE TO THE WORLD</p>
+
+            <h2>Dear Stranger,</h2>
+
+            <p class="write-description">
+                Write whatever your heart wants to say.
+            </p>
+
+            <textarea
+                id="messageInput"
+                maxlength="1500"
+                placeholder="Somewhere, someone might need to hear this..."
+            ></textarea>
+
+            <input
+                type="text"
+                id="senderInput"
+                maxlength="25"
+                placeholder="Your name (optional)"
+            >
+
+            <p id="writeError" class="error-message"></p>
+
+            <button id="sendButton" class="send-button">
+                SEND INTO THE WORLD ✨
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
